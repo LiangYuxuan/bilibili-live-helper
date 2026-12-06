@@ -23,7 +23,7 @@
   "devDependencies": {
     "@rhyster/eslint-config": "^2.0.44",
     "@types/node": "^26.6.11",
-    "@types/node-cron": "^3.0.11",
+    "@types/node-cron": "^4.6.0",
     "@types/qrcode": "^1.5.6",
     "eslint": "^10.16.0",
     "typescript": "^6.0.3"

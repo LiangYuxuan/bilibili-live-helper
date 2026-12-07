@@ -1,13 +1,19 @@
 import util from 'node:util';
 
 import {
-    getGiftBagList, getGiftConfig, doRoomInit, sendGiftBag,
+    getGiftBagList,
+    getGiftConfig,
+    doRoomInit,
+    sendGiftBag,
 } from '../api.ts';
 import logger from '../logger.ts';
 import { getFullMedalList } from '../utils.ts';
 
 export default async (cookies: string, {
-    uid, roomIDs, sendGiftType, sendGiftTime,
+    uid,
+    roomIDs,
+    sendGiftType,
+    sendGiftTime,
 }: {
     uid: number,
     roomIDs: number[],

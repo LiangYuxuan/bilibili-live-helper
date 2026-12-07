@@ -43,9 +43,18 @@ export default async (cookies: string, config: Config) => {
     const { uid } = userInfo;
 
     const castTable: [
-        boolean, string, (
-            cookies: string, {
-                uid, medals, danmuList, roomIDs, sendGiftType, sendGiftTime, watchLiveRoomIDs,
+        boolean,
+        string,
+        (
+            cookies: string,
+            {
+                uid,
+                medals,
+                danmuList,
+                roomIDs,
+                sendGiftType,
+                sendGiftTime,
+                watchLiveRoomIDs,
             }: {
                 uid: number,
                 medals: Medal[],

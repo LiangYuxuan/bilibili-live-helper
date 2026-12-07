@@ -1,7 +1,11 @@
 import util from 'node:util';
 
 import {
-    getWearedMedal, wearMedal, takeOffMedal, getRoomInfo, sendDanmu,
+    getWearedMedal,
+    wearMedal,
+    takeOffMedal,
+    getRoomInfo,
+    sendDanmu,
 } from '../api.ts';
 import logger from '../logger.ts';
 import { retry, delay } from '../utils.ts';

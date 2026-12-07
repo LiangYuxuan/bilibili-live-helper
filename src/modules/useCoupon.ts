@@ -1,7 +1,8 @@
 import util from 'node:util';
 
 import {
-    getUserCoupon, createOrder,
+    getUserCoupon,
+    createOrder,
 } from '../api.ts';
 import logger from '../logger.ts';
 

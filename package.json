@@ -21,7 +21,7 @@
     "tsx": "^4.23.15"
   },
   "devDependencies": {
-    "@rhyster/eslint-config": "^2.0.44",
+    "@rhyster/eslint-config": "^2.1.2",
     "@types/node": "^26.6.11",
     "@types/node-cron": "^4.6.0",
     "@types/qrcode": "^1.5.6",

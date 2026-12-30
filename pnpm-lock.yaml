@@ -192,14 +192,14 @@ importers:
         specifier: ^18.0.10
         version: 18.0.10
       node-cron:
-        specifier: ^4.6.2
-        version: 4.6.2
+        specifier: ^4.7.0
+        version: 4.7.0
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
       tsx:
-        specifier: ^4.23.16
-        version: 4.23.16
+        specifier: ^4.23.18
+        version: 4.23.18
     devDependencies:
       '@rhyster/eslint-config':
         specifier: ^2.1.5
@@ -1058,8 +1058,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  node-cron@4.6.2:
-    resolution: {integrity: sha512-PWXJcZTIhLWupuQshh7rquSVzgMzadr5TJ/wzFL1AjX9xwrD3GuxjULoISReh36ie++LCkQg7EtTJBAdpwoNrg==}
+  node-cron@4.7.0:
+    resolution: {integrity: sha512-5VidKgKMA0+88wqrMgR+wKddlLdiv8KyCyJf4oRjPpFvrPtXmqGHgRsKdE33FFyLpbB1U8Vl2kbii4I2aJs4Ew==}
     engines: {node: '>=20'}
 
   nth-check@2.1.1:
@@ -1178,8 +1178,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  tsx@4.23.16:
-    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
+  tsx@4.23.18:
+    resolution: {integrity: sha512-nnoZb/d0N0Ix36f3lezKPIpiT2LGhUkEHuxApoHhHr4O6qujuljcjdTKmkqPFUAUABUn5pT0BArUZVPMKDK5Wg==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -1442,7 +1442,7 @@ snapshots:
 
   '@types/node-cron@4.6.0':
     dependencies:
-      node-cron: 4.6.2
+      node-cron: 4.7.0
 
   '@types/node@26.6.12':
     dependencies:
@@ -2000,7 +2000,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  node-cron@4.6.2: {}
+  node-cron@4.7.0: {}
 
   nth-check@2.1.1:
     dependencies:
@@ -2098,7 +2098,7 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  tsx@4.23.16:
+  tsx@4.23.18:
     dependencies:
       esbuild: 0.28.0
     optionalDependencies:
